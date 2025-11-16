@@ -24,6 +24,8 @@ import subprocess
 import textwrap
 
 
+import utils.transport
+import utils.session
 def check_call(*args, **kwargs):
   print(args)
   subprocess.check_call(*args, **kwargs)

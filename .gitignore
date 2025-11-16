@@ -1,4 +1,5 @@
-.vscode/
 
 # Vim temporary files
 **/*.swp
+config.bat
+node_modules
